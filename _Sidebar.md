@@ -8,4 +8,4 @@
 
 [18 Dec - Second note](https://github.com/Grarre/blappbio/wiki/Second-note) 
 
-[19 Dec - Third note](https://github.com/Grarre/blappbio.wiki.git)
+[19 Dec - Third note](https://github.com/Grarre/blappbio/wiki/2017-12-19)
